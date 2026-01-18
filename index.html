@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RUBOOST - Продвижение Rutube #1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { 
+              sans: ['Inter', 'sans-serif'], 
+              display: ['Orbitron', 'sans-serif'] 
+            },
+            colors: {
+              rutube: {
+                primary: '#0077FF',
+                accent: '#E60033',
+                dark: '#0B0C10',
+                card: '#1F2833',
+                neon: '#66FCF1',
+                success: '#00E096'
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { 
+        background-color: #0B0C10; 
+        color: #C5C6C7; 
+        overflow-x: hidden; 
+        font-family: 'Inter', sans-serif; 
+      }
+      .glass-panel { 
+        background: rgba(31, 40, 51, 0.4); 
+        backdrop-filter: blur(16px); 
+        border: 1px solid rgba(255, 255, 255, 0.05); 
+      }
+      .custom-scroll::-webkit-scrollbar { width: 6px; }
+      .custom-scroll::-webkit-scrollbar-thumb { background: #1F2833; border-radius: 10px; }
+      .custom-scroll::-webkit-scrollbar-thumb:hover { background: #0077FF; }
+      @keyframes slideUp { 
+        from { opacity: 0; transform: translateY(20px); } 
+        to { opacity: 1; transform: translateY(0); } 
+      }
+      .animate-slide-up { animation: slideUp 0.4s ease-out forwards; }
+      .neon-glow {
+        box-shadow: 0 0 15px rgba(0, 119, 255, 0.3);
+      }
+      .rutube-gradient {
+        background: linear-gradient(135deg, #0077FF 0%, #E60033 100%);
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@^2.90.1",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
